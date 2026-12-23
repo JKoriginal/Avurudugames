@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="si"><head><meta charset="utf-8">
+<title>සිංහල අවුරුදු ක්‍රීඩා</title>
+<meta name="claude:search" content="A Sinhala and Tamil New Year (Avurudu) games website with eight playable mini games: kana mutti pot breaking, placing the eye on the elephant, tug of war, greasy pole, pillow fight, bun eating, lime and spoon, and papaya seed guessing. Players pick an illustrated card, play by tap or keyboard and collect stars. Bright turmeric yellow and scarlet village poster look, in Sinhala and English.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gemunu+Libre:wght@600;800&family=Yaldevi:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#ffc526,#4a1226);--sun:light-dark(#fff0b0,#ff9a3c);--hill:light-dark(#3f9b45,#1d4a31);--hill2:light-dark(#1f7038,#12341f);--red:#d92a1c;--bg:light-dark(#fffaf0,#260912);--ink:light-dark(#3b0d14,#fff0d8);--card:light-dark(#fff,#3a101d);--btn:light-dark(#c9210f,#ffc526);--on:light-dark(#fff,#3b0d14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Yaldevi,"Noto Sans Sinhala","Iskoola Pota",sans-serif;overflow-x:clip}
+h1,h2,h3,.d{font-family:"Gemunu Libre","Noto Sans Sinhala",sans-serif;font-weight:800;line-height:1.12;margin:0}
+h2{font-size:clamp(30px,4.5vw,44px)}p{margin:0}
+[data-lang=si] .en,[data-lang=en] .si,[hidden]{display:none!important}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+button,.b{font:600 17px/1.2 Yaldevi,"Noto Sans Sinhala",sans-serif;min-height:46px;padding:10px 20px;border:0;border-radius:10px;background:var(--btn);color:var(--on);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+button.q{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid light-dark(#1240a0,#8fd0ff);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body data-lang="si">
+
+<style>
+header{background:var(--sky)}header .w{display:flex;align-items:center;gap:10px;padding-block:10px}
+header a.d{color:inherit;text-decoration:none;font-size:25px;margin-right:auto}header button{padding:8px 14px}
+</style>
+<header><div class="w"><a class="d" href="#home"><span class="si">අවුරුදු ක්‍රීඩා</span><span class="en">Avurudu Games</span></a>
+<button class="q" id="snd" aria-pressed="true"><span class="si">ශබ්දය</span><span class="en">Sound</span>&nbsp;<span id="sndv">✓</span></button>
+<button class="q" id="lang"><span class="si" lang="en">English</span><span class="en" lang="si">සිංහල</span></button></div></header>
+
+<main id="homeview">
+<style>
+.hero{background:var(--sky);position:relative;overflow:hidden}
+.hero .w{position:relative;z-index:1;padding-top:clamp(18px,3vw,40px)}
+.hero h1{font-size:clamp(40px,6.2vw,72px);max-width:11ch}.hero p{max-width:34ch;margin:14px 0 20px;font-size:18px}
+.hero svg{display:block;width:100%;height:auto;overflow:visible}
+.cd{margin-left:14px;font-weight:600}
+@media(min-width:760px){.hero .w{position:absolute;inset:0;margin:auto}.hero svg{min-height:480px;max-height:640px}}@media(min-width:760px) and (max-width:1000px){.far{display:none}}
+@keyframes sw{from{transform:rotate(-13deg)}to{transform:rotate(13deg)}}.sw{transform-origin:830px 90px;animation:sw 1.9s ease-in-out infinite alternate}
+</style>
+<section class="hero"><div class="w">
+<h1><span class="si">සිංහල අවුරුදු ක්‍රීඩා</span><span class="en">Sinhala Avurudu games</span></h1>
+<p><span class="si">කණා මුට්ටියේ සිට කොට්ට පොර දක්වා, ගමේ අවුරුදු ක්‍රීඩා අටක් මෙතැනම සෙල්ලම් කරන්න.</span><span class="en">Eight village New Year games, from breaking the clay pot to the pillow fight, ready to play right here.</span></p>
+<a class="b" href="#games"><span class="si">සෙල්ලම් කරමු</span><span class="en">Let’s play</span></a><span class="cd" id="cd"></span></div>
+<svg viewBox="0 0 1200 600" preserveAspectRatio="xMaxYMax meet" role="img" aria-label="Girl on an Avurudu swing under a flowering erabadu tree, with a koha bird">
+<defs><g id="fl"><path d="M0 0C-26-8-40-30-34-52C-16-46-2-26 0 0Z" fill="#d92a1c"/><path d="M0 0C-12-22-10-50 4-66C18-46 16-20 0 0Z" fill="#f2452c"/><path d="M0 0C14-24 34-34 50-32C44-12 24 0 0 0Z" fill="#b81c14"/><path d="M0 0C10 14 30 18 42 10C32-4 14-6 0 0Z" fill="#e23420"/></g>
+<g id="lf"><path d="M0 0C20-34 60-36 84-10C58 14 24 16 0 0Z" fill="#2f8a3e"/><path d="M0 0C28-10 56-14 84-10C58 14 24 16 0 0Z" fill="#1f6d33"/></g>
+<g id="palm"><path d="M-7 0C-2-80 4-140 22-200L32-198C18-130 12-70 11 0Z" fill="#8a5a33"/><g fill="var(--hill2)"><path d="M27-200C-10-240-60-230-84-186C-50-204-10-206 27-200Z"/><path d="M27-200C10-256-30-276-64-266C-30-250 0-230 27-200Z"/><path d="M27-200C40-256 80-272 112-258C78-246 50-228 27-200Z"/><path d="M27-200C70-230 116-218 134-172C104-194 66-204 27-200Z"/><path d="M27-200C0-190-30-160-34-124C-12-150 10-176 27-200Z"/><path d="M27-200C52-186 76-158 78-124C60-150 44-176 27-200Z"/></g><circle cx="20" cy="-192" r="9" fill="#d98a1f"/><circle cx="36" cy="-190" r="9" fill="#c27312"/></g></defs>
+<circle cx="600" cy="300" r="170" fill="var(--sun)"/>
+<path d="M-1500 400L0 440C160 360 300 380 460 420S800 350 1200 400V600H-1500Z" fill="light-dark(#8cc152,#28553a)"/>
+<use class="far" href="#palm" x="480" y="450" transform="translate(120 112) scale(.75)"/>
+<path d="M-1500 470L0 500C240 430 420 470 640 480S1000 440 1200 470V600H-1500Z" fill="var(--hill)"/>
+<g class="far" transform="translate(30 146) scale(.8)"><path d="M200 392H372V492H200Z" fill="#f3dcb2"/><path d="M310 392H372V492H310Z" fill="#d9b67f"/><path d="M170 398L222 322H350L402 398Z" fill="#a8551f"/><path d="M350 322L402 398H322Z" fill="#7f3c12"/><path d="M262 428H296V492H262Z" fill="#6b2b14"/><path d="M218 424H246V450H218Z" fill="#6b2b14"/></g>
+<path d="M-1500 540L0 548C300 500 700 530 1200 510V600H-1500Z" fill="var(--hill2)"/>
+<path d="M1120 600C1100 420 1110 260 1200 150V600Z" fill="#6b3a22"/><path d="M1170 600C1150 440 1160 300 1200 220V600Z" fill="#4d2615"/>
+<path d="M1200 60C1060 50 900 100 640 66C620 62 624 78 640 82C860 118 1000 120 1200 160Z" fill="#6b3a22"/><path d="M640 82C860 118 1000 120 1200 160V136C1000 104 860 104 640 82Z" fill="#4d2615"/>
+<g class="sw"><path d="M786 88V400M874 92V400" stroke="#f7e3b0" stroke-width="6"/>
+<rect x="766" y="396" width="128" height="13" rx="4" fill="#8a4a20"/>
+<path d="M842 300C880 310 900 350 884 398H800C790 350 806 312 842 300Z" fill="#fff"/><path d="M800 372C750 376 730 400 724 446L756 450C766 424 790 412 850 410L884 398V360Z" fill="#d92a1c"/><path d="M724 446L756 450L757 440L727 436Z" fill="#ffc526"/><path d="M728 446L724 474L702 482L706 490H736L748 448Z" fill="#9a5a34"/>
+<path d="M822 306C800 330 790 326 784 300L792 298C798 310 806 306 818 296ZM862 312C880 322 876 306 870 290L879 288C892 320 884 340 858 330Z" fill="#9a5a34"/>
+<path d="M838 214C884 208 900 250 886 290C908 330 896 350 886 362C880 330 868 310 850 296Z" fill="#2a120d"/><circle cx="838" cy="262" r="36" fill="#a86238"/><path d="M804 252C808 214 860 206 876 240C880 262 872 280 862 288C866 262 846 246 804 252Z" fill="#2a120d"/><path d="M812 276Q822 288 834 279" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="816" cy="262" r="4" fill="#2a120d"/><circle cx="838" cy="262" r="4" fill="#2a120d"/><use href="#fl" transform="translate(876 236) scale(.45)"/></g>
+<g><use href="#lf" x="690" y="96"/><use href="#lf" transform="translate(960 120) rotate(30)"/><use href="#lf" transform="translate(1040 70) rotate(200)"/><use href="#lf" transform="translate(1100 140) rotate(60) scale(1.2)"/><use href="#lf" transform="translate(640 76) rotate(170) scale(.8)"/>
+<use href="#fl" transform="translate(660 76) scale(1.1) rotate(-20)"/><use href="#fl" transform="translate(720 92) rotate(150)"/><use href="#fl" transform="translate(960 100) scale(1.3)"/><use href="#fl" transform="translate(1010 130) rotate(160) scale(1.2)"/><use href="#fl" transform="translate(1090 80) scale(1.6) rotate(-10)"/><use href="#fl" transform="translate(1150 170) rotate(190) scale(1.5)"/></g>
+<g transform="translate(905 92)"><path d="M-14 0C-54-20-50-62-16-72C-8-92 24-94 30-72L48-66L30-60C30-34 20-10 0 0L-50 34L-60 26Z" fill="#17212e"/><path d="M-14-6C-38-22-34-46-12-54C0-36 0-18-14-6Z" fill="#2c4058"/><path d="M28-74L50-66L29-60Z" fill="#cfe0a8"/><circle cx="16" cy="-72" r="6" fill="#f2452c"/><circle cx="17" cy="-72" r="2.5" fill="#17212e"/></g>
+<g fill="#b4552a"><path d="M470 520C430 520 424 570 452 588H512C540 570 534 520 494 520Z"/><path d="M458 508H506V522H458Z" fill="#8f3d1a"/><path d="M500 522C530 530 532 570 508 588H494C516 566 514 540 494 520Z" fill="#8f3d1a"/></g></svg></section>
+
+<style>
+#games{padding-block:clamp(36px,5vw,64px)}.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:22px}
+.tot{font-weight:600}.st{color:light-dark(#d98200,#ffc526);letter-spacing:2px;white-space:nowrap}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#grid h3{font-size:20px!important}#grid small{display:none}}
+#grid a{background:var(--card);color:inherit;text-decoration:none;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 0 light-dark(#ecd9b4,#16040a);transition:transform .15s}#grid a:hover{transform:translateY(-4px)}
+#grid canvas{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}#grid div{padding:12px 14px 14px}#grid h3{font-size:25px}#grid small{font-size:15px;line-height:1.45;margin:4px 0}
+</style>
+<section id="games"><div class="w"><div class="top"><h2><span class="si">ක්‍රීඩාවක් තෝරන්න</span><span class="en">Pick a game</span></h2><p class="tot" id="tot"></p></div><div id="grid"></div></div></section>
+
+<style>
+.nk{background:#c9210f;color:#fff;padding-block:clamp(36px,5vw,60px)}.nk ol{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:22px 28px}
+.nk b{display:block;font:800 25px/1.2 "Gemunu Libre","Noto Sans Sinhala",sans-serif;color:#ffd75e;margin-bottom:4px}
+footer{background:#3b0d14;color:#ffe9c4;padding-block:24px;font-size:15px}
+</style>
+<section class="nk"><div class="w"><h2><span class="si">අවුරුදු චාරිත්‍ර පිළිවෙළ</span><span class="en">How the New Year unfolds</span></h2><ol id="nk"></ol></div></section>
+<footer><div class="w"><span class="si">සුබ අලුත් අවුරුද්දක් වේවා! ඔබේ ලකුණු මේ උපාංගයේ පමණක් සුරැකේ.</span><span class="en">Suba aluth avuruddak wewa! Your scores are kept on this device only.</span></div></footer>
+</main>
+
+<main id="playview" hidden>
+<style>
+#playview .w{padding-block:16px 40px;display:grid;gap:14px;max-width:1080px}
+.ph{display:flex;align-items:center;gap:14px}.ph h1{font-size:clamp(26px,4vw,40px)}
+.stage{position:relative;width:100%;max-width:min(100%,max(320px,calc(100vh - 230px)));margin-inline:auto;border-radius:16px;overflow:hidden;background:#8fd3e8}
+#cv{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:pointer}
+#hud{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;gap:8px;padding:10px;pointer-events:none;font-weight:600}#hud span{background:#3b0d14;color:#ffe9c4;border-radius:8px;padding:3px 12px}#hud span:empty{display:none}
+#ov{position:absolute;inset:0;background:rgba(59,13,20,.82);color:#fff3dc;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding:20px}#ov .d{font-size:clamp(28px,6vw,44px)}#ov p{max-width:34ch}#ov .st{font-size:44px;color:#ffc526;line-height:1}#ov button{background:#ffc526;color:#3b0d14}#ov div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+#ctl{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}#ctl button{flex:1;min-height:68px;font-size:20px;max-width:300px}#ctl button.s{flex:0 0 60px;padding:0}#ctl input{flex:1 1 160px;accent-color:var(--red);height:44px}#ctl output{font:800 40px/1 "Gemunu Libre";width:2.2em;text-align:center}
+.inf h2{font-size:25px;margin-bottom:4px}.inf{display:grid;gap:18px}
+@media(min-width:900px){#playview .w{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);column-gap:32px}.ph{grid-column:1/-1}.inf{grid-column:2;grid-row:2/4;align-content:start;padding-top:8px}}
+</style>
+<div class="w"><div class="ph"><a class="b" href="#games"><span class="si">ආපසු</span><span class="en">Back</span></a><h1 id="gt"></h1></div>
+<div class="stage"><canvas id="cv" width="1200" height="1200" aria-label="Game"></canvas><div id="hud"><span id="h1"></span><span id="h2"></span></div><div id="ov" aria-live="polite"></div></div>
+<div id="ctl"></div>
+<div class="inf"><div><h2><span class="si">ක්‍රීඩා කරන හැටි</span><span class="en">How to play</span></h2><p id="how"></p></div><div><h2><span class="si">ගමේ සම්ප්‍රදාය</span><span class="en">In the village</span></h2><p id="trad"></p></div><div><h2><span class="si">හොඳම ලකුණු</span><span class="en">Best score</span></h2><p id="best"></p></div></div></div>
+</main>
+
+<script src="games.js"></script></body></html>
